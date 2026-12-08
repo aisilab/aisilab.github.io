@@ -2,6 +2,7 @@
 layout: page
 title: MIST Project
 permalink: /mist/
+nav_exclude: true
 ---
 
 ## MIST: Scalable Mechanistic Interpretability for Safe and Trustworthy LLM Agents
@@ -21,3 +22,5 @@ MIST develops scalable methods for mechanistic interpretability to understand th
 ## Funding
 
 MIST is funded by the Novo Nordisk Foundation through a RECRUIT grant (2026–2031).
+
+[← All projects](/projects/)
