@@ -14,12 +14,14 @@ permalink: /team/
 
 {{ member.content }}
 
-{% if member.email or member.github or member.scholar or member.linkedin or member.website %}
-{% if member.email %}[Email](mailto:{{ member.email }}){% endif %}
-{% if member.website %} | [Website]({{ member.website }}){% endif %}
-{% if member.github %} | [GitHub]({{ member.github }}){% endif %}
-{% if member.scholar %} | [Google Scholar]({{ member.scholar }}){% endif %}
-{% if member.linkedin %} | [LinkedIn]({{ member.linkedin }}){% endif %}
+{% assign links = "" | split: "" %}
+{% if member.email %}{% capture l %}[Email](mailto:{{ member.email }}){% endcapture %}{% assign links = links | push: l %}{% endif %}
+{% if member.website %}{% capture l %}[Website]({{ member.website }}){% endcapture %}{% assign links = links | push: l %}{% endif %}
+{% if member.github %}{% capture l %}[GitHub]({{ member.github }}){% endcapture %}{% assign links = links | push: l %}{% endif %}
+{% if member.scholar %}{% capture l %}[Google Scholar]({{ member.scholar }}){% endcapture %}{% assign links = links | push: l %}{% endif %}
+{% if member.linkedin %}{% capture l %}[LinkedIn]({{ member.linkedin }}){% endcapture %}{% assign links = links | push: l %}{% endif %}
+{% if links.size > 0 %}
+{{ links | join: " &#124; " }}
 {% endif %}
 
 {% endfor %}
