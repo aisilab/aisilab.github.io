@@ -1,8 +1,8 @@
 ---
 name: Danial Namazifard
-role: PhD Student (since May, 2026)
+role: PhD Student (since May 2026)
 affiliation: University of Southern Denmark (SDU)
-order: 4
+order: 5
 email: namazifard@imada.sdu.dk
 website: https://namazifard.github.io 
 scholar: https://scholar.google.com/citations?user=NshkQfgAAAAJ

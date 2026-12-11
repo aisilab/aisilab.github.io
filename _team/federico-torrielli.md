@@ -1,9 +1,9 @@
 ---
 name: Federico Torrielli
-role: Guest PhD Student (Apr-Jun 2026)
+role: Postdoctoral Researcher
 affiliation:
 image:
-order: 6
+order: 2
 email: torrielli@imada.sdu.dk
 website: https://federicotorrielli.github.io
 research_areas:

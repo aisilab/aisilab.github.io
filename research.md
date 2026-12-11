@@ -12,10 +12,35 @@ A selection of our recent publications is listed below, organized by theme.
 ## Interpretability
 
 {% include publication.html
+    title="Verbalizing Activation Differences with Natural Language Autoencoders"
+    authors="Andrea Blasi Núñez, Gianluca Barmina, Federico Torrielli, Thiusius Rajeeth Savarimuthu, Peter Schneider-Kamp, and Lukas Galke Poech"
+    venue="IASEAI"
+    year="2027"
+    preprint_url="https://arxiv.org/abs/2610.30934"
+%}
+
+{% include publication.html
+    title="Sparse Importance Is Not a Sparse Decomposition: A Routing-Consistency Check for Parameter Decomposition"
+    authors="Knud Rasmus Sønderbek, Danial Namazifard, and Lukas Galke Poech"
+    venue="EACL Findings"
+    year="2027"
+    preprint_url="https://arxiv.org/abs/2612.00458"
+%}
+
+{% include publication.html
+    title="Position: Machine Ecology and Interpretability-Informed Control"
+    authors="Lukas Galke Poech"
+    venue="AI Transparency Journal 1(1)"
+    year="2026"
+    paper_url="https://aitj.org/index.php/journal/article/view/22"
+%}
+
+{% include publication.html
     title="Rethinking Pivot Programming Languages in Code Language Models"
     authors="Andor Diera, Lukas Galke Poech, Matthias Tichy"
     venue="EMNLP"
     year="2026"
+    preprint_url="https://arxiv.org/abs/2609.22988"
     abstract="Multilingual code language models transfer skills across programming languages (PLs), but whether any PL occupies a privileged pivot position remains contested: geometric analyses point to C-family languages and Go, while behavioral evidence highlights Python. We revisit this question under controls for representational anisotropy and length variation across PLs, two confounds that compromise prior cosine-based analyses. Across three code models, we study three views of cross-PL organization: pairwise PL geometry, PL–English alignment, and pivoted retrieval through candidate PL representation spaces. The results are relation-dependent. Code–code geometry reveals structured language regions but no universal center; code–English alignment favors high-level scripting languages; and pivoted retrieval favors different intermediate spaces for code–code and English–code transfer. These findings suggest that Python’s special role is better understood as English-facing affinity than as universal geometric centrality."
 %}
 
@@ -61,7 +86,8 @@ A selection of our recent publications is listed below, organized by theme.
 {% include publication.html
     title="Morphology Matters: Probing the Cross-linguistic Morphological Generalization Abilities of Large Language Models through a Wug Test"
     authors="Anh Dang, Limor Raviv, Lukas Galke"
-    venue="Cognitive Modeling and Computational Linguistics Workshop at ACL 2024"
+    venue="Cognitive Modeling and Computational Linguistics Workshop at ACL"
+    year="2024"
     paper_url="https://aclanthology.org/2024.cmcl-1.15/"
 %}
 
@@ -73,13 +99,16 @@ A selection of our recent publications is listed below, organized by theme.
     venue="Ninth AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
     year="2026"
     preprint_url="https://arxiv.org/abs/2605.31170"
+    code_url="https://github.com/aisilab/emergent-languages"
+    data_url="https://huggingface.co/datasets/aisilab/MoltSpeech"
 %}
 
 {% include publication.html
     title="The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
     authors="Filippo Tonini, Federico Torrielli, Anton Danholt Lautrup, Peter Schneider-Kamp, Mustafa Mert Çelikok, and Lukas Galke Poech"
-    venue="AI Transparency Conference"
+    venue="AI Transparency Journal 1(1)"
     year="2026"
+    paper_url="https://aitj.org/index.php/journal/article/view/15"
     preprint_url="https://arxiv.org/abs/2606.10747"
     code_url="https://github.com/aisilab/arbiter"
 %}
@@ -87,8 +116,9 @@ A selection of our recent publications is listed below, organized by theme.
 {% include publication.html
     title="The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure"
     authors="Lucas Bergholdt Hansen, Federico Torrielli, Filippo Tonini, and Lukas Galke Poech"
-    venue="AI Transparency Conference"
+    venue="AI Transparency Journal 1(1)"
     year="2026"
+    paper_url="https://aitj.org/index.php/journal/article/view/16"
     preprint_url="https://arxiv.org/abs/2607.14865"
     code_url="https://github.com/LucasBergholdt/EnergySociety"
 %}
@@ -99,6 +129,7 @@ A selection of our recent publications is listed below, organized by theme.
     venue="ACL Findings"
     year="2026"
     preprint_url="https://arxiv.org/abs/2512.07407"
+    code_url="https://github.com/aisilab/Prolog-as-a-Tool"
 %}
 
 {% include publication.html
@@ -121,6 +152,31 @@ A selection of our recent publications is listed below, organized by theme.
     code_url="https://github.com/pippot/Superadditive-cooperation-LLMs"
 %}
 
+## Alignment, Privacy & Evaluation
+
+{% include publication.html
+    title="Living constitutions: Participatory alignment for sovereign foundation models"
+    authors="Stine Lyngsø Beltoft, Jonas Vistrup, Peter Schneider-Kamp, and Lukas Galke Poech"
+    venue="IASEAI"
+    year="2027"
+    preprint_url="https://arxiv.org/abs/2611.13402"
+%}
+
+{% include publication.html
+    title="When Redaction Fails to Erase: PII Removal Does Not Prevent LLM Attribute Reconstruction Attacks"
+    authors="William Brach, Richard Šléher, Martin Vančo, Andrej Vyšný, and Lukas Galke Poech"
+    venue="IASEAI"
+    year="2027"
+%}
+
+{% include publication.html
+    title="Observed, Curated, Reused: Observation Bias in Clinical AI Evaluation"
+    authors="Md Shamim Ahmed, Lukas Galke Poech, and Richard Röttger"
+    venue="6th Machine Learning for Health Symposium (ML4H)"
+    year="2026"
+    preprint_url="https://arxiv.org/abs/2611.27301"
+%}
+
 ## Sustainability & Resource Impact
 
 *In collaboration with [OdenseNLP](https://odensenlp.github.io)*
@@ -130,7 +186,9 @@ A selection of our recent publications is listed below, organized by theme.
     authors="Mogens From, Jacob Nielsen, Lukas Galke Poech, and Peter Schneider-Kamp"
     venue="AAAI"
     year="2026"
+    paper_url="https://ojs.aaai.org/index.php/AAAI/article/view/39256"
     preprint_url="https://arxiv.org/abs/2502.06728"
+    code_url="https://github.com/schneiderkamplab/DeToNATION"
 %}
 
 {% include publication.html
@@ -145,7 +203,7 @@ A selection of our recent publications is listed below, organized by theme.
 {% include publication.html
     title="When are 1.58 bits enough? A Bottom-up Exploration of Quantization-aware Training with Ternary Weights"
     authors="Jacob Nielsen, Lukas Galke, and Peter Schneider-Kamp"
-    venue="18th International Conference on Agents and Artificial Intelligence (ICAART)"
+    venue="17th International Conference on Agents and Artificial Intelligence (ICAART)"
     year="2025"
     abstract="Contemporary machine learning models, such as language models, are powerful, but come with immense resource requirements both at training and inference time. It has been shown that decoder-only language models can be trained to a competitive state with ternary weights (1.58 bits per weight), facilitating efficient inference. Here, we start our exploration with non-transformer model architectures, investigating 1.58-bit training for multi-layer perceptrons and graph neural networks. Then, we explore 1.58-bit training in other transformer-based language models, namely encoder-only and encoder-decoder models. Our results show that in all of these settings, 1.58-bit training is on par with or sometimes even better than the standard 32/16-bit models."
     preprint_url="https://arxiv.org/abs/2411.05882"
