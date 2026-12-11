@@ -54,13 +54,6 @@ author:
 collections:
   team:
     output: false
-    order:
-      - lukas-galke-poech.md
-      - anton-danholt-lautrup.md
-      - annemette-brok-pirchert.md
-      - filippo-tonini.md
-      - federico-torrielli.md
-      - william-brach.md
 
 # Plugins
 plugins:

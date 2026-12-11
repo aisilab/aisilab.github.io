@@ -1,6 +1,6 @@
 ---
 name: Anton Danholt Lautrup
-role: Postdoc (since February 2026)
+role: Postdoctoral Researcher (since February 2026)
 affiliation: University of Southern Denmark (SDU)
 image:
 order: 1

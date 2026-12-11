@@ -4,8 +4,6 @@ title: Team
 permalink: /team/
 ---
 
-*The AI Safety & Interpretability Lab is currently being established. This page will be updated as soon as new members join.*
-
 {% assign sorted_team = site.team | sort: "order" %}
 {% for member in sorted_team %}
 ## {{ member.name }}
