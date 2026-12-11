@@ -9,11 +9,6 @@ linkedin: https://www.linkedin.com/in/lukas-galke-poech-8086b0155/
 scholar: https://scholar.google.com/citations?user=AHGGdYQAAAAJ
 image: /assets/images/lukas-galke-poech.jpg
 order: 0
-research_areas:
-  - Machine learning
-  - Language Modeling
-  - Interpretability
-  - AI Safety
 tags:
   - "Interpretability"
   - "Agentic & multi-agent safety"
