@@ -13,6 +13,10 @@ research_areas:
   - Guardrails
   - LLM Agents
   - Information Retrieval
+tags:
+  - "Agentic & multi-agent safety"
+  - "Human rights, privacy & surveillance"
+  - "Security & robustness"
 ---
 
 As a DDC x TrygFonden Fellow, William works on [Poisoning the Well](/poisoning-the-well/), a project on how information operations can manipulate AI agents that read the web. William's interests include large language models, information retrieval, agentic systems, and AI on the web.

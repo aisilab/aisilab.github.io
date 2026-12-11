@@ -6,5 +6,9 @@ image:
 order: 4
 research_areas:
   - Agentic and Multi-agent Safety
+tags:
+  - "Agentic & multi-agent safety"
+  - "Control, oversight, & verification"
+  - "Alignment"
 ---
 

@@ -9,4 +9,7 @@ scholar: https://scholar.google.com/citations?user=NshkQfgAAAAJ
 research_areas:
   - Multilingual NLP
   - Mechanistic Interpretability
+tags:
+  - "Interpretability"
+  - "Fairness, equity & access"
 ---

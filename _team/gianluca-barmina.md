@@ -8,5 +8,8 @@ research_areas:
   - LLM Evaluation
   - Memorization
   - Interpretability
+tags:
+  - "Evaluations & risk quantification"
+  - "Interpretability"
 ---
 

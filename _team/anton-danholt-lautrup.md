@@ -8,5 +8,7 @@ research_areas:
   - Generative models
   - Machine learning for tabular data
   - Fundamentals of interpretability
+tags:
+  - "Interpretability"
 ---
 

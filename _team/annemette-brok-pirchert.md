@@ -7,5 +7,7 @@ order: 3
 research_areas:
   - Interpretable Architectures
   - Mechanistic Interpretability
+tags:
+  - "Interpretability"
 ---
 
