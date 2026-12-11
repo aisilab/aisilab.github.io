@@ -13,7 +13,8 @@
     }
 </style>
 
-<div style="border: 1px solid" class="container mx-auto mb-2 px-2 py-2">
+{% assign pub_tags = include.tags | split: ";" %}
+<div style="border: 1px solid" class="publication container mx-auto mb-2 px-2 py-2" data-tags="{% for t in pub_tags %}{{ t | strip }}{% unless forloop.last %}|{% endunless %}{% endfor %}">
     <div class="publication-title" style="font-weight: bold; font-size: 1.2rem;">{{ include.title }}</div>
     <div class="publication-authors">{{ include.authors }}</div>
     <div class="publication-venue" style="font-size: 1.05rem; font-weight: 500; margin-top: 0.25rem;">
@@ -48,4 +49,9 @@
         <a class="mr-1" href="{{ include.data_url }}">Data</a>
     {% endif %}
     </div>
+    {% if pub_tags.size > 0 %}
+    <div class="publication-tags">
+    {% for t in pub_tags %}<button type="button" class="pub-tag" data-tag="{{ t | strip }}">{{ t | strip }}</button>{% endfor %}
+    </div>
+    {% endif %}
 </div>
