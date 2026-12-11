@@ -45,7 +45,7 @@ A selection of our recent publications is listed below, newest first. Use the ta
     authors="William Brach, Richard Šléher, Martin Vančo, Andrej Vyšný, and Lukas Galke Poech"
     venue="IASEAI"
     year="2027"
-    tags="Human rights, privacy & surveillance; Security & robustness"
+    tags="Human rights, privacy & surveillance"
 %}
 
 ## 2026
@@ -163,7 +163,7 @@ A selection of our recent publications is listed below, newest first. Use the ta
     year="2025"
     paper_url="https://doi.org/10.34842/3vr5-5r49"
     preprint_url="https://arxiv.org/abs/2403.14427"
-    tags="Agentic & multi-agent safety"
+    tags="Interpretability"
 %}
 
 {% include publication.html
@@ -227,5 +227,5 @@ A selection of our recent publications is listed below, newest first. Use the ta
     venue="Cognitive Modeling and Computational Linguistics Workshop at ACL"
     year="2024"
     paper_url="https://aclanthology.org/2024.cmcl-1.15/"
-    tags="Evaluations & risk quantification"
+    tags="Interpretability"
 %}
