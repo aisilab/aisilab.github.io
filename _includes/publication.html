@@ -13,7 +13,7 @@
     }
 </style>
 
-{% assign pub_tags = include.tags | split: "," %}
+{% assign pub_tags = include.tags | split: ";" %}
 <div style="border: 1px solid" class="publication container mx-auto mb-2 px-2 py-2" data-tags="{% for t in pub_tags %}{{ t | strip }}{% unless forloop.last %}|{% endunless %}{% endfor %}">
     <div class="publication-title" style="font-weight: bold; font-size: 1.2rem;">{{ include.title }}</div>
     <div class="publication-authors">{{ include.authors }}</div>
