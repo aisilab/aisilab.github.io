@@ -7,6 +7,5 @@ order: 4
 tags:
   - "Agentic & multi-agent safety"
   - "Control, oversight, & verification"
-  - "Alignment"
 ---
 
