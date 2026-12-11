@@ -81,6 +81,15 @@ A selection of our recent publications is listed below, newest first. Use the ta
 %}
 
 {% include publication.html
+    title="Curating the Collapse: How Sample-Level Auditing Accelerates Model Collapse in Synthesis of Tabular Data"
+    authors="William Martin Stevenson, Anne Gerdes, Lukas Galke Poech, and Anton Danholt Lautrup"
+    venue="AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
+    year="2026"
+    code_url="https://github.com/wmstevenson/CuratedCollapse"
+    tags="Evaluations & risk quantification"
+%}
+
+{% include publication.html
     title="The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
     authors="Filippo Tonini, Federico Torrielli, Anton Danholt Lautrup, Peter Schneider-Kamp, Mustafa Mert Çelikok, and Lukas Galke Poech"
     venue="AI Transparency Journal 1(1)"
