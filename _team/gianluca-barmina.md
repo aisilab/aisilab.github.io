@@ -1,5 +1,5 @@
 ---
-name: Gianluca Barmina 
+name: Gianluca Barmina
 role: PhD Student (since 2025)
 affiliation: University of Southern Denmark (SDU)
 image:

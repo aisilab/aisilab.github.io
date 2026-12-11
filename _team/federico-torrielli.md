@@ -1,7 +1,7 @@
 ---
 name: Federico Torrielli
 role: Postdoctoral Researcher
-affiliation:
+affiliation: University of Southern Denmark (SDU)
 image:
 order: 2
 email: torrielli@imada.sdu.dk
@@ -12,4 +12,5 @@ research_areas:
   - Human-AI Interaction
 tags:
   - "Interpretability"
+  - "Alignment"
 ---
