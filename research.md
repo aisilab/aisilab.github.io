@@ -112,6 +112,15 @@ A selection of our recent publications is listed below, newest first. Use the ta
 %}
 
 {% include publication.html
+    title="Influence of Prompt Engineering on Small Language Models for Guarded Query Routing"
+    authors="Richard Šléher, William Brach, Kristián Košťál, and Lukas Galke Poech"
+    venue="Scandinavian Conference on Artificial Intelligence (SCAI)"
+    year="2026"
+    preprint_url="https://arxiv.org/abs/2607.24801"
+    tags="Security & robustness; Control, oversight, & verification"
+%}
+
+{% include publication.html
     title="Training Language Models to Use Prolog as a Tool"
     authors="Niklas Mellgren, Peter Schneider-Kamp, and Lukas Galke Poech"
     venue="ACL Findings"
