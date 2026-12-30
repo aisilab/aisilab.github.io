@@ -53,7 +53,7 @@ A selection of our recent publications is listed below, newest first. Use the ta
 {% include publication.html
     title="Position: Machine Ecology and Interpretability-Informed Control"
     authors="Lukas Galke Poech"
-    venue="AI Transparency Journal 1(1)"
+    venue="AI Transparency Conference (published in AI Transparency Journal 1(1))"
     year="2026"
     paper_url="https://aitj.org/index.php/journal/article/view/22"
     tags="Interpretability; Agentic & multi-agent safety; Control, oversight, & verification"
@@ -92,7 +92,7 @@ A selection of our recent publications is listed below, newest first. Use the ta
 {% include publication.html
     title="The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment"
     authors="Filippo Tonini, Federico Torrielli, Anton Danholt Lautrup, Peter Schneider-Kamp, Mustafa Mert Çelikok, and Lukas Galke Poech"
-    venue="AI Transparency Journal 1(1)"
+    venue="AI Transparency Conference (published in AI Transparency Journal 1(1))"
     year="2026"
     paper_url="https://aitj.org/index.php/journal/article/view/15"
     preprint_url="https://arxiv.org/abs/2606.10747"
@@ -103,7 +103,7 @@ A selection of our recent publications is listed below, newest first. Use the ta
 {% include publication.html
     title="The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure"
     authors="Lucas Bergholdt Hansen, Federico Torrielli, Filippo Tonini, and Lukas Galke Poech"
-    venue="AI Transparency Journal 1(1)"
+    venue="AI Transparency Conference (published in AI Transparency Journal 1(1))"
     year="2026"
     paper_url="https://aitj.org/index.php/journal/article/view/16"
     preprint_url="https://arxiv.org/abs/2607.14865"
