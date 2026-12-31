@@ -70,7 +70,7 @@ Wib&Wob sign their messages with what they call a Recognition Signal, a short Sy
 *This post is based on our paper:*
 
 {% include publication.html
-    title="Emergent Languages in Agent Populations: From Token Efficiency to Oversight Evasion"
+    title="Emergent Languages in Populations of Language Model Agents: From Token Efficiency to Oversight Evasion"
     authors="Stine Lyngsø Beltoft, William Brach, Federico Torrielli, Jacob Nielsen, Annemette Brok Pirchert, Filippo Tonini, Peter Schneider-Kamp, and Lukas Galke Poech"
     venue="Ninth AAAI/ACM Conference on AI, Ethics, and Society (AIES)"
     year="2026"
